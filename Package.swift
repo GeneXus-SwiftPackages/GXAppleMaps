@@ -10,8 +10,8 @@ let package = Package(
 			targets: ["GXAppleMapsWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreModule_Common_Maps.git", exact: "5.0.0"),
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreModule_Common_Maps.git", exact: "5.0.4"),
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXAppleMapsWrapper",
@@ -23,8 +23,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXAppleMaps",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXAppleMaps-5.0.0.xcframework.zip",
-			checksum: "4e26a7668cabed50d09472b00b182c9a53743cc47d86b0b0114e098f58f76fd0"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXAppleMaps-5.0.4.xcframework.zip",
+			checksum: "e8b0752133c9f3c5e1eed35f2009f0e4f46b655aadf6a4376fd9aac6bc08c200"
 		)
 	]
 )
